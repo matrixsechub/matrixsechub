@@ -8,15 +8,15 @@
 
 - **Human-Approved Multi-Agent Workflow Architecture:** n8n, Cloudflare Workers, GitHub, Slack, and MCP-oriented workflows, with human approvals and verification controls.
 - **Prompt-Injection & AI Security Audit:** authorized adversarial testing, LLM-agent/MCP workflow reviews, guardrail verification, and bounded remediation planning.
-- **Pearl OS — Rolling Operator Preview:** pre-production governance and operator-control sandbox; [join the waitlist](https://mshops.net/waitlist).
+- **Pearl OS — Rolling Operator Preview:** pre-production governance and operator-control sandbox; [join the waitlist](https://www.mshops.net/waitlist).
 
 ## Engineering portfolio
 
 - [GH0ST-LAY3R — prompt-injection security framework](https://github.com/matrixsechub/GH0ST-LAY3R)
 - [ai-security-framework — architectural portfolio reference](https://github.com/matrixsechub/ai-security-framework)
-- [MSHOPS.NET — services, case studies and interactive demos](https://mshops.net)
+- [MSHOPS.NET — services, case studies and interactive demos](https://www.mshops.net)
 
-**Reported local verification:** 324 passing tests (238 TypeScript, 79 Python, 7 local integration). This is a local test count, not a production reliability or customer-outcome metric. Verify against the pinned test report before treating it as independently audited evidence.
+**Reported local verification:** 324 passing tests (238 TypeScript, 79 Python, 7 local integration). This is a local test count, not a production reliability or customer-outcome metric, and no public test report is linked here yet.
 
 **Operator credentials:** U.S. Army Veteran · B.S. Cybersecurity (3.8 GPA) · Bilingual (EN/ES)
 
