@@ -18,7 +18,7 @@
 
 [![Pearl OS card showing the pre-production operator console with sample missions, agent roster, and approval decisions.](./assets/card-pearl-os.webp)](https://www.mshops.net/waitlist)
 
-![Engineering portfolio card with a glass server rack, a prompt-injection illustration, and the GH0ST-LAY3R and ai-security-framework repository names.](./assets/card-portfolio.webp)
+[![Engineering portfolio card with a glass server rack, a prompt-injection illustration, and the GH0ST-LAY3R and ai-security-framework repository names.](./assets/card-portfolio.webp)](https://github.com/matrixsechub/GH0ST-LAY3R)
 
 - [GH0ST-LAY3R — prompt-injection security framework](https://github.com/matrixsechub/GH0ST-LAY3R)
 - [ai-security-framework — architectural portfolio reference](https://github.com/matrixsechub/ai-security-framework)
